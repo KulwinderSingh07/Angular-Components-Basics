@@ -11,6 +11,6 @@ export class DashboardItemComponent {
   // @Input({required:true}) imag e!: {src:string, alt:string};
   // @Input({required:true}) title!:string;
 
-  image=input.required<{str:string, alt:string}>();
+  image=input.required<{src:string, alt:string}>();
   title=input.required<string>();
 }
